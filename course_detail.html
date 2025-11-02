@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Course Detail</title>
+
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+			rel="stylesheet" />
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+		<link rel="stylesheet" href="./assests/css/stylesheet.css" />
+		<link rel="stylesheet" href="./course_detail.css" />
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+	</head>
+	<body>
+		<section class="Navbar">
+			<div class="site-navbar-wrap">
+				<div class="site-navbar-top">
+					<div class="container py-2">
+						<div
+							class="d-flex link_con align-items-start justify-content-between gap-4 flex-wrap justify-content-between">
+							<div class="">
+								<div
+									class="d-flex link_cont flex-wrap gap-3 justify-content-start w-auto">
+									<a href="#" class="d-flex flex-wrap align-items-center mr-4">
+										<i class="fa-solid fa-envelope me-2"></i>
+										<span class="">edu@acqlondon.co.uk</span>
+									</a>
+									<a href="#" class="d-flex align-items-center mr-auto">
+										<i class="fa-solid fa-phone me-2"></i>
+										<span class="">+44 7539 314443</span>
+									</a>
+									<a href="#" class="d-flex align-items-center mr-auto">
+										<i class="fa-solid fa-circle-info me-2"></i>
+										<span class="">Request info</span>
+									</a>
+								</div>
+							</div>
+							<div class="">
+								<div class="d-flex flex-wrap justify-content-end img-social">
+									<img
+										src="./assests/images/snapchat.png"
+										class="img-fluid"
+										alt=""
+										style="width: 29px" />
+									<img src="./assests/images/twitter.png" alt="" />
+									<img src="./assests/images/instagram.png" alt="" />
+									<a href="https://web.facebook.com/AcqLondon"
+										><img src="./assests/images/Facebook.png" alt=""
+									/></a>
+									<img src="./assests/images/Youtube.png" alt="" />
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<nav class="navbar navbar-expand-lg shadow bg-white">
+				<div class="container">
+					<a class="navbar-brand me-0" href="index.html">
+						<img class="logo-nav" src="assests/images/logo.png" alt="" />
+					</a>
+
+					<button
+						class="navbar-toggler"
+						type="button"
+						data-bs-toggle="offcanvas"
+						data-bs-target="#offcanvasMenu"
+						aria-controls="offcanvasMenu"
+						aria-expanded="false"
+						aria-label="Toggle navigation">
+						<i class="fa-solid fa-bars text-white"></i>
+					</button>
+
+					<div
+						class="offcanvas offcanvas-end"
+						tabindex="-1"
+						id="offcanvasMenu"
+						aria-labelledby="offcanvasMenuLabel">
+						<div class="offcanvas-header">
+							<h5 class="offcanvas-title" id="offcanvasMenuLabel">
+								<a class="navbar-brand me-0" href="index.php">
+									<img class="logo-nav" src="assests/images/logo.png" alt="" />
+								</a>
+							</h5>
+
+							<button
+								type="button"
+								class="btn-close text-reset"
+								data-bs-dismiss="offcanvas"
+								aria-label="Close"></button>
+						</div>
+
+						<div class="offcanvas-body justify-content-end">
+							<ul class="navbar-nav" style="width: 87%">
+								<li class="about nav-item active lg:me-1 me-0">
+									<a class="nav-link cool-link" href="about_acq.html"
+										>About Us</a
+									>
+								</li>
+								<li class="about nav-item me-1">
+									<a class="nav-link cool-link" href="/course_detail.html"
+										>Courses</a
+									>
+								</li>
+								<li class="about nav-item me-1">
+									<a class="nav-link cool-link" href="study.html">Study</a>
+								</li>
+								<li class="about nav-item me-1">
+									<a class="nav-link cool-link" href="admission.html"
+										>Admission</a
+									>
+								</li>
+
+								<li class="about nav-item me-1">
+									<a class="nav-link cool-link" href="enroll_now.html"
+										>Enroll Now</a
+									>
+								</li>
+								<li class="about nav-item me-1">
+									<a class="nav-link cool-link" href="student_support.html"
+										>Student Support</a
+									>
+								</li>
+								<li class="about nav-item me-1">
+									<a class="nav-link cool-link" href="contact_us.html"
+										>Contact</a
+									>
+								</li>
+							</ul>
+
+							<a href="login.html" class="btn btn-p btn-ou me-0 lg:me-2"
+								>Login to LMS</a
+							>
+						</div>
+					</div>
+				</div>
+			</nav>
+		</section>
+		<section class="hero-section">
+			<div class="overlay"></div>
+			<h1>
+				Explore Top Courses in Health, IT, and Business — Start Your Learning
+				Journey Today
+			</h1>
+		</section>
+
+		<section class="py-5" style="background-color: #f8f9fa">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-3 mb-4 position-relative">
+						<div class="position-sticky top-[10px]" style="top: 10px">
+							<h5 class="fw-bold mb-3">Select Courses</h5>
+
+							<div class="dropdown mb-3 position-relative">
+								<button
+									class="btn bg-white text-dark py-3 border w-100 text-start dropdown-toggle text-truncate pe-3"
+									type="button"
+									data-bs-toggle="dropdown"
+									aria-expanded="false"
+									id="computers-it-dropdown">
+									Computers & <br />Information Technology
+								</button>
+								<ul
+									class="dropdown-menu w-100 p-0 border-0"
+									style="z-index: 1050">
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="artificial-intelligence"
+											>Artificial Intelligence (AI) <br />and Machine
+											Learning</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="cybersecurity"
+											>Cybersecurity</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="data-science"
+											>Data Science and Analytics</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="software-development"
+											>Software Development</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="cloud-computing"
+											>Cloud Computing</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="blockchain"
+											>Blockchain Technology</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="devops"
+											>DevOps Engineer</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="ui-ux-design"
+											>UX and UI Design</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="quantum-computing"
+											>Quantum Computing</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="network-admin"
+											>Network & System Administration</a
+										>
+									</li>
+								</ul>
+							</div>
+
+							<div class="dropdown mb-3 position-relative">
+								<button
+									class="btn bg-white text-dark py-3 border w-100 text-start dropdown-toggle text-truncate pe-3"
+									type="button"
+									data-bs-toggle="dropdown"
+									aria-expanded="false"
+									id="healthcare-dropdown">
+									Health Care & Health Sciences
+								</button>
+								<ul
+									class="dropdown-menu w-100 p-0 border-0"
+									style="z-index: 1050">
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="healthcare"
+											>All Health Care &amp; Health Sciences</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="nursing"
+											>Nursing</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="biomedical-science"
+											>Biomedical Science</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="health-informatics"
+											>Health Informatics & AI</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="public-health"
+											>Public Health</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="healthcare-management"
+											>Healthcare Management</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="mental-health"
+											>Mental Health & Psychology</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="physiotherapy"
+											>Physiotherapy</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="occupational-therapy"
+											>Occupational Therapy</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="speech-therapy"
+											>Speech & Language Therapy</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="dietetics"
+											>Dietetics</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="pharmacy"
+											>Clinical Pharmacy</a
+										>
+									</li>
+								</ul>
+							</div>
+
+							<div class="dropdown position-relative">
+								<button
+									class="btn bg-white text-dark py-3 border w-100 text-start dropdown-toggle text-truncate pe-3"
+									type="button"
+									data-bs-toggle="dropdown"
+									aria-expanded="false"
+									id="business-dropdown">
+									Entrepreneurship & Business
+								</button>
+								<ul
+									class="dropdown-menu w-100 p-0 border-0"
+									style="z-index: 1050">
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="entrepreneurship"
+											>Entrepreneurship</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="marketing"
+											>Marketing & Branding</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="business-management"
+											>Business Management</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="finance"
+											>Finance & Accounting</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="hr-management"
+											>HR Management</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="ecommerce"
+											>E-commerce & Digital Business</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="leadership"
+											>Leadership & Strategy</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="project-management"
+											>Project Management</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="international-business"
+											>International Business</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="business-analytics"
+											>Business Analytics</a
+										>
+									</li>
+									<li>
+										<a
+											href="#"
+											class="dropdown-item text-black py-3 px-2"
+											data-category="startup-innovation"
+											>Startup Innovation</a
+										>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-lg-9">
+						<div class="d-flex justify-content-between align-items-center mb-3">
+							<h4 class="fw-bold mb-0" id="main-heading">
+								Information Technology and Computing
+							</h4>
+							<select class="form-select w-auto" id="filterSelect">
+								<option value="random" selected>Best Courses</option>
+								<option value="popularity">Popularity</option>
+								<option value="newest">Newest</option>
+								<option value="level4">Level 4</option>
+								<option value="level5">Level 5</option>
+							</select>
+						</div>
+
+						<div id="courseCardsContainer" class="row g-4"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	 	<footer class="bg-gre py-5" style="background-color: #d3e0e9">
+			<div class="container">
+				<div
+					class="d-flex flex-wrap gap-5 justify-content-between align-items-start">
+					<div class="content_footer_links">
+						<h6>Explore</h6>
+
+						<ul>
+							<li><a href="course_detail.html"> Courses</a></li>
+							<li><a href="about_acq.html"> About US</a></li>
+						</ul>
+					</div>
+					<div class="content_footer_links">
+						<h6>FAQ</h6>
+
+						<ul>
+							<li><a href="#"> lms related </a></li>
+							<li><a href="#"> lms related </a></li>
+							<li><a href="#"> lms related </a></li>
+							<li><a href="#"> lms related </a></li>
+						</ul>
+					</div>
+					<div class="content_footer_links">
+						<h6>Policies</h6>
+						<ul>
+							<li><a href="./TermsandConditions.html"> T & C </a></li>
+							<li>
+								<a href="./AdmissionPolicies.html"> Admission Policies </a>
+							</li>
+							<li>
+								<a href="./CertificationPolicy.html">
+									Certification Policies
+								</a>
+							</li>
+							<li><a href="./PaymentTerms.html"> Payment Terms </a></li>
+							<li><a href="./RefundPolicies.html"> Refund Policies </a></li>
+							<li>
+								<a href="./ConflictResolution.html"> Conflict Resolution </a>
+							</li>
+						</ul>
+					</div>
+					<div class="content_footer_links">
+						<h6>Connect</h6>
+						<ul>
+							<li><a href="#"> Email: Edu@acqlondon.co.uk </a></li>
+							<li><a href="#"> Telephone: +44 7539 314443</a></li>
+							<li><a href="#"> Social Media </a></li>
+						</ul>
+					</div>
+					<div class="content_footer_links">
+						<h6>Collaboration</h6>
+						<ul>
+							<li><a href="#"> OTHM </a></li>
+							<li><a href="#"> ECET-Sri Lanka </a></li>
+							<!-- <li><a href="#"> Social Media </a></li> -->
+						</ul>
+					</div>
+					<div class="content_footer_links">
+						<h6>Social media</h6>
+						<ul>
+							<li>
+								<a href="#">
+									<div class="d-flex align-items-center gap-2">
+										<img src="./assests/images/snapchat.png" alt="" />
+										<p class="mb-0">Snapchat</p>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<div class="d-flex align-items-center gap-2">
+										<img src="./assests/images/twitter.png" alt="" />
+										<p class="mb-0">Twitter</p>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="https://web.facebook.com/AcqLondon">
+									<div class="d-flex align-items-center gap-2">
+										<img src="./assests/images/Facebook.png" alt="" />
+										<p class="mb-0">Facebook</p>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<div class="d-flex align-items-center gap-2">
+										<img src="./assests/images/Youtube.png" alt="" />
+										<p class="mb-0">Youtube</p>
+									</div>
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<div class="d-flex align-items-center gap-2">
+										<img src="./assests/images/instagram.png" alt="" />
+										<p class="mb-0">Instagram</p>
+									</div>
+								</a>
+							</li>
+							<!-- <li><a href="#"> ECET-Sri Lanka </a></li> -->
+							<!-- <li><a href="#"> Social Media </a></li> -->
+						</ul>
+					</div>
+					<div class="content_footer_links last_picutre_img d-none flex-column">
+						<img src="./assests/images/footer_l;ast_pic.png" alt="" srcset="" />
+					</div>
+				</div>
+			</div>
+		</footer>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+		<!-- footer here -->
+		<div class="bg-blue">
+			<h6 class="mb-0">Copyrights © 2024 Tritmint, All Rights Reserved</h6>
+		</div>
+		<script src="./courses/courses-data.js"></script>
+
+		<script>
+			// Function to get all courses as a flat array
+			function getAllCourses() {
+				const allCourses = [];
+				for (const category in courseData) {
+					courseData[category].forEach((course) => {
+						course.category = category;
+						allCourses.push(course);
+					});
+				}
+				return allCourses;
+			}
+			// Function to get random courses
+			function getRandomCourses(count = 3) {
+				const allCourses = getAllCourses();
+				const filteredCourses = allCourses.filter(
+					(course) => course.showInfont
+				);
+				return filteredCourses.slice(0, count);
+			}
+
+			// Function to get popular courses
+			function getPopularCourses() {
+				const allCourses = getAllCourses();
+				return allCourses.filter((course) => course.isPopular);
+			}
+
+			function getlevelCourse() {
+				const allCourses = getAllCourses();
+				return allCourses.filter((course) => course.isPopular);
+			}
+
+			// Function to get newest courses
+			function getNewestCourses() {
+				const allCourses = getAllCourses();
+				return [...allCourses].sort(
+					(a, b) => new Date(b.dateAdded) - new Date(a.dateAdded)
+				);
+			}
+
+			// Function to update the displayed cards and title
+			function renderCards(courses, title = "Featured Courses") {
+				const container = document.getElementById("courseCardsContainer");
+				const heading = document.getElementById("main-heading");
+
+				// Set the main heading text
+				heading.textContent = title;
+
+				if (!container) return;
+				container.innerHTML = "";
+
+				if (courses.length === 0) {
+					container.innerHTML =
+						'<div class="col-12"><div class="alert alert-info mb-0">No courses found.</div></div>';
+					return;
+				}
+
+				courses.forEach((c) => {
+					const wrap = document.createElement("div");
+					wrap.className = "col-12";
+
+					let badgeHtml = "";
+					if (c.isPopular) {
+						badgeHtml =
+							'<span class="popular-badge badge bg-danger">Popular</span>';
+					}
+
+					wrap.innerHTML = `
+                    <div class="card mb-4 shadow-sm border border-primary-subtle rounded-3 position-relative" style="background-color: #ffffff">
+                        ${badgeHtml}
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="${
+																	c.image
+																}" class="img-fluid h-100 rounded-start object-fit-cover" alt="${
+						c.title
+					}" style="height: 200px; width: 100%; object-fit: cover;" />
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body py-3 px-4 me-5">
+                                    <h5 class="card-title text-primary fw-semibold mb-2">${
+																			c.title
+																		}</h5>
+                                    <p class="card-text small mb-3" style="color: #6c757d">${
+																			c.desc
+																		}</p>
+                                    <div class="d-flex flex-wrap gap-2 text-muted small mb-3">
+                                        <span><i class="bi bi-calendar me-1"></i> Added: ${new Date(
+																					c.dateAdded
+																				).toLocaleDateString()}</span>
+                                    </div>
+                                    <a href="${
+																			c.link
+																		}" class="btn btn-sm btn-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+					container.appendChild(wrap);
+				});
+			}
+
+			// Event handler for sidebar clicks
+			function handleFilterClick(event) {
+				event.preventDefault();
+
+				const categoryKey = event.target.getAttribute("data-category");
+				if (categoryKey) {
+					// Update the URL and render the cards
+					history.replaceState(null, "", `?cat=${categoryKey}`);
+
+					const items = courseData[categoryKey] || [];
+					const title = titleMap[categoryKey] || "Course Details";
+					renderCards(items, title);
+
+					// Reset filter to relevance
+					document.getElementById("filterSelect").value = "random";
+
+					// Close the dropdown menu
+					const dropdownMenu = event.target.closest(".dropdown-menu");
+					if (dropdownMenu) {
+						bootstrap.Dropdown.getInstance(
+							dropdownMenu.previousElementSibling
+						).hide();
+					}
+				}
+			}
+
+			function getLevelCourses(level) {
+				const allCourses = getAllCourses();
+				return allCourses.filter((course) => {
+					// Look inside title for "Level X"
+					return course.title
+						.toLowerCase()
+						.includes(`level ${level}`.toLowerCase());
+				});
+			}
+
+			// Event handler for filter change
+			function handleFilterChange() {
+				const filterValue = document.getElementById("filterSelect").value;
+				let filteredCourses = [];
+				let title = "Featured Courses";
+
+				switch (filterValue) {
+					case "popularity":
+						filteredCourses = getPopularCourses();
+						title = "Popular Courses";
+						break;
+					case "newest":
+						filteredCourses = getNewestCourses();
+						title = "Newest Courses";
+						break;
+					case "level4":
+						filteredCourses = getLevelCourses(4);
+						title = "Level 4 Courses";
+						break;
+					case "level5":
+						filteredCourses = getLevelCourses(5);
+						title = "Level 5 Courses";
+						break;
+					case "random":
+					default:
+						filteredCourses = getRandomCourses();
+						title = "Featured Courses";
+						break;
+				}
+
+				renderCards(filteredCourses, title);
+			}
+
+			// Get the initial category from the URL on page load
+			function getInitialCategory() {
+				const params = new URLSearchParams(window.location.search);
+				return params.get("cat");
+			}
+
+			// Wait for the DOM to be fully loaded
+			document.addEventListener("DOMContentLoaded", () => {
+				// Attach click event listeners to all dropdown items
+				const dropdownItems = document.querySelectorAll(".dropdown-item");
+				dropdownItems.forEach((item) => {
+					item.addEventListener("click", handleFilterClick);
+				});
+
+				// Attach change event to filter select
+				document
+					.getElementById("filterSelect")
+					.addEventListener("change", handleFilterChange);
+
+				// Render the initial set of cards
+				const initialCategory = getInitialCategory();
+
+				if (initialCategory) {
+					const items = courseData[initialCategory] || [];
+					const title = titleMap[initialCategory] || "Course Details";
+					renderCards(items, title);
+				} else {
+					// Show random courses by default
+					const randomCourses = getRandomCourses();
+					renderCards(randomCourses, "Featured Courses");
+				}
+			});
+		</script>
+	</body>
+</html>
